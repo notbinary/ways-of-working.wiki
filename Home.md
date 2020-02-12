@@ -1,4 +1,4 @@
-Welcome to the Notbinary **'Ways of Working Wiki'** - say that after a couple of Camden Pale Ales.
+Welcome to the Notbinary **'Ways of Working Wiki'** - _try saying that after a couple of Camden Pale Ales._
 
 This is where we will capture our emerging, evolving approaches for our digital services work.
 
