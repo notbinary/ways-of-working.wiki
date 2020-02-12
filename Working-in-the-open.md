@@ -1,10 +1,11 @@
-coming soon
+General working in the open words coming soon
 
 
+## Weeknotes
 
 We write project #weeknotes to think out loud, to share our learnings with our clients (and our own teams) and to contribute to the wider digital government community. They are open by nature and collaborative by design but they have some rules.
 
-## The rules
+### ## The rules
 
 **Stay in your lane**. Project weeknotes should be focused on the project not anything else interesting that may or may not have happened. In-jokes are out.
 
